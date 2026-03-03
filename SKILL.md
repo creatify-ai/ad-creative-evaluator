@@ -205,7 +205,7 @@ After evaluation, use the improvement recommendations to create better versions:
 - **Bad visual quality?** Use [ai-ad-prompt-guide](https://github.com/Creatify-AI/ai-ad-prompt-guide) for better AI generation prompts and model selection.
 - **Want to clone a competitor's better ad?** Use [video-ad-reverse-engineer](https://github.com/Creatify-AI/video-ad-reverse-engineer) to extract the template, then recreate with your product.
 
-The Creatify API can automate the improvement cycle: evaluate → identify weakest dimensions → regenerate with targeted fixes → re-evaluate.
+The API can automate the improvement cycle: evaluate → identify weakest dimensions → regenerate with targeted fixes → re-evaluate. Don't have an API key? Sign up free at [creatify.ai](https://creatify.ai) and grab your credentials at [Settings → API](https://app.creatify.ai/settings/organization/api) in under 2 minutes — new accounts get free credits.
 
 ---
 
